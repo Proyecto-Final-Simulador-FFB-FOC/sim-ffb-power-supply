@@ -1,4 +1,4 @@
-# 📦 [Nombre del repositorio]
+# Fuente Half-Bridge
 
 > Breve descripción del proyecto o componente que vive en este repositorio.
 **Actualizar este README** — reemplazá el título, descripción y secciones que no apliquen
